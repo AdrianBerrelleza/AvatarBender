@@ -1,15 +1,30 @@
+import Personajes.Aang;
+import Personajes.Katara;
+import Personajes.Personaje;
+import Personajes.Sokka;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+        Sokka sokka = new Sokka();
+        sokka.presentacion();
+        System.out.println(sokka);
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+        Personaje personaje = new Sokka();
+        personaje.presentacion();
+
+        Katara katara = new Katara();
+        katara.presentacion();
+        katara.controlarAgua();
+
+        Aang ang = new Aang();
+        ang.presentacion();
+        ang.controlarAgua();
+        ang.controlarAire();
+        ang.controlarTierra();
+        ang.controlarFuego();
+
+
     }
 }
